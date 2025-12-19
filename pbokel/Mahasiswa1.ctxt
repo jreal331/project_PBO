@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Mahasiswa1
+comment1.params=n
+comment1.target=void\ setData(java.lang.String)
+comment2.params=n\ np
+comment2.target=void\ setData(java.lang.String,\ int)
+comment3.params=np
+comment3.target=void\ setData(int)
+comment4.params=
+comment4.target=void\ tampil()
+numComments=5
